@@ -7,6 +7,8 @@ Every word is load-bearing — the plea, the dream-shift, the punchline.
 Revision pass: kept the entry line unchanged, checked the plea still
 opens the line, the dream-shift still sets up the overtime refusal,
 and the punchline still lands last with nothing explaining the joke.
+Second look: the sleep setting stays implied by the plea itself,
+so no extra scene-setting is needed before the overtime refusal.
 """
 
 from pathlib import Path
