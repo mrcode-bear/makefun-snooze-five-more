@@ -4,6 +4,9 @@
 The joke is a shift already worked: dreaming of being at work all night
 counts as overtime, so five more minutes is a refusal to do it unpaid.
 Every word is load-bearing — the plea, the dream-shift, the punchline.
+Revision pass: kept the entry line unchanged, checked the plea still
+opens the line, the dream-shift still sets up the overtime refusal,
+and the punchline still lands last with nothing explaining the joke.
 """
 
 from pathlib import Path
